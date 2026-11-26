@@ -29,5 +29,5 @@ runs/
 *.safetensors
 
 # Operating system
-.DS_Srore
+.DS_Store
 Thumbs.db

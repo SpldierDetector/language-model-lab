@@ -51,7 +51,7 @@ The project emphasizes understanding the fundamental mechanisms of neural networ
 
 ## Project Status
 
-Early development — project initialization.
+Active development — neural network fundamentals.
 
 ## Author
 
@@ -87,3 +87,19 @@ python -m pip check
 ```
 
 GPU setup instructions will be added later.
+
+## Implemented Modules
+
+| Module | Description |
+|---|---|
+| `check_environment.py` | Development environment and device diagnostics |
+| `tensor_basics.py` | Tensor dimensions, data types, and memory usage |
+| `tensor_operations.py` | Vector and matrix operations |
+| `neuron.py` | Basic artificial neuron with ReLU activation |
+
+## Running Experiments
+
+python src/check_environment.py
+python src/tensor_basics.py
+python src/tensor_operations.py
+python src/neuron.py
