@@ -99,7 +99,9 @@ GPU setup instructions will be added later.
 
 ## Running Experiments
 
+```bash
 python src/check_environment.py
 python src/tensor_basics.py
 python src/tensor_operations.py
 python src/neuron.py
+```

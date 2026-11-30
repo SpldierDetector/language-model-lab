@@ -26,7 +26,7 @@ def main() -> None:
   inputs = torch.tensor([1.0, 2.0, 3.0])
   output = neuron.forward(inputs)
 
-  print("--- Artifical Neuron ---")
+  print("--- Artificial Neuron ---")
   print("Inputs:", inputs)
   print("Weights:", neuron.weights)
   print("Bias:", neuron.bias)
