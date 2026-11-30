@@ -86,7 +86,23 @@ Verify the installation:
 python -m pip check
 ```
 
-GPU setup instructions will be added later.
+### GPU Installation (NVIDIA CUDA)
+
+A compatible NVIDIA driver is required.
+
+Install dependencies for GPU-based development:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pip install -r requirements-cuda.txt
+```
+
+Verify the installation:
+
+```bash
+python -m pip check
+python src/check_environment.py
+```
 
 ## Implemented Modules
 
@@ -97,6 +113,7 @@ GPU setup instructions will be added later.
 | `tensor_operations.py` | Vector and matrix operations |
 | `neuron.py` | Basic artificial neuron with ReLU activation |
 | `linear_layer.py` | Trainable fully connected layer implemented from scratch |
+| `autograd_basics.py` | Automatic differentiation and manual gradient descent on CPU or GPU |
 
 ## Running Experiments
 
@@ -106,4 +123,5 @@ python src/tensor_basics.py
 python src/tensor_operations.py
 python src/neuron.py
 python src/linear_layer.py
+python src/autograd_basics.py
 ```
